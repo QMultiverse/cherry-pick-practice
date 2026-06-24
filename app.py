@@ -1,4 +1,5 @@
 def main():
+    print("[develop build]")
     print("App starting up")
 
 
